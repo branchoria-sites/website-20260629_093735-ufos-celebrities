@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "site_id": "legacy-7f45b288892deee1e1d9",
+  "within_scope_groups": {
+    "legacy-7f45b288892deee1e1d9::real footage is not alien proof": [
+      {
+        "path": "/navy-videos-0316b5/",
+        "title": "Real footage is not alien proof",
+        "property_id": "legacy-7f45b288892deee1e1d9"
+      },
+      {
+        "path": "/authentication/",
+        "title": "Real Footage Is Not Alien Proof",
+        "property_id": "legacy-7f45b288892deee1e1d9"
+      }
+    ]
+  },
+  "across_scope_groups": {},
+  "summary": {
+    "total_records": 242,
+    "present_titles": 242,
+    "absent_or_short_titles": 0,
+    "within_scope_duplicate_groups": 1,
+    "across_scope_duplicate_groups": 0
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://celebrity-ufos.branchoria.com/sitemap.xml
